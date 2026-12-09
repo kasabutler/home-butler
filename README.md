@@ -2,7 +2,7 @@
 
 Keep track of everything about your home, the way a butler would.
 
-Live at **https://bnet46278.github.io/home-butler/** once it's set up (see below).
+Live at **https://kasabutler.github.io/home-butler/** once it's set up (see below).
 
 This first version covers sign-in and property ownership:
 
