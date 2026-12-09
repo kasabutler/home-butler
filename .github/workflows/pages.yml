@@ -1,4 +1,4 @@
-# Publishes the app on GitHub Pages (https://bnet46278.github.io/home-butler/) on every change to main,
+# Publishes the app on GitHub Pages (https://kasabutler.github.io/home-butler/) on every change to main,
 # and from the Actions tab (Run workflow). Needs Settings -> Pages -> Source: GitHub Actions.
 name: Publish to GitHub Pages
 

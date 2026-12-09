@@ -40,7 +40,7 @@ Deno.serve(async (req) => {
   const p = r.property as { street: string; apt: string; city: string; state: string; zip: string }
   const from = r.from as { email: string; phone: string }
   const address = `${p.street}${p.apt ? `, ${p.apt}` : ''}, ${p.city}, ${p.state} ${p.zip}`
-  const link = Deno.env.get('APP_URL') ?? 'https://bnet46278.github.io/home-butler/'
+  const link = Deno.env.get('APP_URL') ?? 'https://kasabutler.github.io/home-butler/'
   const subject = `A new owner joined ${address} on Home Butler`
   const text =
     `A new owner has added ${address} to Home Butler.\n\n` +
