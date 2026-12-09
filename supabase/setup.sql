@@ -92,6 +92,10 @@ drop policy if exists "add own profile" on profiles;
 create policy "add own profile" on profiles for insert to authenticated with check (id = auth.uid());
 drop policy if exists "change own profile" on profiles;
 create policy "change own profile" on profiles for update to authenticated using (id = auth.uid()) with check (id = auth.uid());
+-- New Supabase projects no longer give the app's roles access to new tables by default, so profiles needs an
+-- explicit grant (the policies above still limit it to your own row). The other tables stay closed: the app
+-- reaches them only through the security-definer functions below.
+grant select, insert, update on profiles to authenticated;
 
 -- ============ address matching ============
 

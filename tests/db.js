@@ -17,8 +17,8 @@ const AUTH_STANDIN = `
     $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
   grant usage on schema auth to anon, authenticated;
   grant usage on schema public to anon, authenticated;
-  -- Like Supabase: new tables and functions in public are open to the app's roles unless setup.sql says otherwise.
-  alter default privileges in schema public grant all on tables to anon, authenticated;
+  -- Like a new Supabase project: functions in public are open to the app's roles unless setup.sql revokes them,
+  -- but tables are not, so setup.sql must grant table access itself.
   alter default privileges in schema public grant execute on functions to anon, authenticated;
 `
 

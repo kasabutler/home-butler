@@ -20,6 +20,8 @@ a { color: var(--accent-dark); }
 .stack > * + * { margin-top: 1rem; }
 .row { display: flex; gap: 0.75rem; flex-wrap: wrap; }
 .grid-address { display: grid; grid-template-columns: 3fr 1fr 2fr; gap: 0.75rem; }
+.grid-street { display: grid; grid-template-columns: 5fr 2fr; gap: 0.75rem; }
+@media (max-width: 360px) { .grid-street { grid-template-columns: 1fr; } }
 .field { display: block; }
 .field span { display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.25rem; }
 .field input {

@@ -34,8 +34,10 @@ export default function AddProperty() {
     <Page title="Add your property">
       <form onSubmit={save} className="stack">
         {!hasHomes && <p className="muted">You don&apos;t have a property yet. Add your home to get started.</p>}
-        <Field label="Street" autoComplete="address-line1" required autoFocus value={a.street} onChange={set('street')} />
-        <Field label="Apt or unit (optional)" autoComplete="address-line2" value={a.apt} onChange={set('apt')} />
+        <div className="grid-street">
+          <Field label="Street" autoComplete="address-line1" required autoFocus value={a.street} onChange={set('street')} />
+          <Field label="Apt or unit" autoComplete="address-line2" placeholder="Optional" value={a.apt} onChange={set('apt')} />
+        </div>
         <div className="grid-address">
           <Field label="City" autoComplete="address-level2" required value={a.city} onChange={set('city')} />
           <Field label="State" autoComplete="address-level1" maxLength={2} required value={a.state} onChange={set('state')} />
