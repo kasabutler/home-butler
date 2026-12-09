@@ -37,7 +37,8 @@ tables themselves are closed to the app, so nobody can read records they shouldn
 1. **Create a Supabase project** for Home Butler at [supabase.com](https://supabase.com/dashboard).
 2. **Set up the database:** Supabase dashboard -> SQL Editor -> New query -> paste all of `supabase/setup.sql` -> Run.
    It's safe to run again after updates.
-3. **Send codes, not links:** Authentication -> Emails -> Templates -> Magic Link: make the message show
+3. **Send codes, not links:** Authentication -> Emails -> Templates. Edit both **Confirm signup** (sent the
+   first time someone signs in with a new email) and **Magic Link** (sent after that) so the message shows
    `{{ .Token }}` (for example "Your Home Butler code is {{ .Token }}"). Keep the code length at 6 under
    Authentication -> Providers -> Email, or longer if you like; the app accepts 6 to 10 digits.
 4. **Connect the app:** put the Project URL and the anon / publishable key (Project Settings -> API) in
